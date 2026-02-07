@@ -1,0 +1,116 @@
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Анкета користувача</title>
+  <style>
+    body {
+      background-color: #000; 
+      background-image: url("image_copy_2.png");
+      background-size: cover;
+      color: #00ff33;
+      font-family: "Segoe UI", sans-serif;
+      display: flex;
+         background-image: url("image_copy_2.png");
+      background-size: cover;
+      color: #00ff33;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding: 50px;
+      min-height: 100vh;
+      margin: 0;
+    }
+    h1 {
+      color: #00ff33;
+      text-align: center;
+      border-bottom: 2px solid #00ff33;
+      padding-bottom: 10px;
+    }
+    .container {
+      border: 2px solid #00ff33;
+      padding: 20px;
+      border-radius: 20px;
+      background-color: rgba(0, 0, 0, 0.8);
+      width: 350px;
+    }
+    fieldset {
+      border: 1px solid #00ff33;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+    legend {
+      color: #00ff33;
+      font-weight: bold;
+      padding: 0 10px;
+    }
+    textarea {
+      width: 100%;
+      height: 80px;
+      margin-top: 10px;
+      background-color: #111;
+      color: #00ff33;
+      border: 1px solid #00ff33;
+      border-radius: 5px;
+      box-sizing: border-box;
+    }
+    .btn {
+      background-color: #00ff33;
+      color: #000;
+      border: none;
+      padding: 10px;
+      margin-top: 10px;
+      width: 100%;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      text-transform: uppercase;
+      display: block;
+      text-align: center;
+      text-decoration: none;
+    }
+    .btn:hover {
+      background-color: #00cc29;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Дорогі користувачі</h1>
+
+  <div class="container">
+    <form action="/submit-path" method="POST">
+      <fieldset>
+        <legend>Дата народження</legend>
+        <label><input type="radio" name="year" value="2014"> 2014</label><br>
+        <label><input type="radio" name="year" value="2015"> 2015</label><br>
+        <label><input type="radio" name="year" value="2016"> 2016</label><br>
+        <label><input type="radio" name="year" value="2017"> 2017</label>
+      </fieldset>
+
+      <label for="about">Напишіть про себе:</label>
+      <textarea id="about" name="about"></textarea>
+
+      <input type="submit" class="btn" value="Відправити на сервер">
+      <input type="reset" class="btn" style="background-color: #333; color: #00ff33;" value="Очистити">
+    </form>
+
+    <hr style="border: 0.5px solid #00ff33; margin: 20px 0;">
+
+    <form action="https://chisto.ua" method="get" target="_blank">
+      <input type="submit" class="btn" value="Перейти на «Чистий Світ»">
+    </form>
+
+    
+  </div>
+
+</body>
+</html>
